@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline Wardens — a turn-based tactics game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <div class="title">
+      <h1>🔥 Emberline Wardens</h1>
+      <p id="objective"></p>
+    </div>
+    <div class="order-wrap">
+      <div class="order-label">TURN ORDER <span id="round-label"></span></div>
+      <div id="turn-order"></div>
+    </div>
+    <div class="head-btns">
+      <button id="btn-help" title="Help (H)">? Help</button>
+      <button id="btn-sound" title="Sound (M)">♪ On</button>
+      <button id="btn-restart" title="Restart (R)">↺ Restart</button>
+    </div>
+  </header>
+  <main>
+    <section id="board-wrap">
+      <div id="banner"></div>
+      <div id="board" role="grid" aria-label="Battle grid"></div>
+      <div id="legend">
+        <span><i class="sw move"></i>move</span>
+        <span><i class="sw range"></i>weapon range</span>
+        <span><i class="sw target"></i>can strike</span>
+        <span>🌲 forest +2 def</span>
+        <span>⛰ hill +range</span>
+        <span>🌊 river blocks</span>
+        <span>🪨 rock blocks shots</span>
+        <span>🔥 shrine mends 4</span>
+      </div>
+    </section>
+    <aside id="side">
+      <div id="unit-card"></div>
+      <div id="actions"></div>
+      <div id="forecast"></div>
+      <div id="log-wrap">
+        <div class="log-label">BATTLE LOG</div>
+        <div id="log"></div>
+      </div>
+      <p class="keys">Click / arrows+Enter to command · <b>Tab</b> next warden ·
+      <b>1</b> attack <b>2</b> ability <b>3</b> heal · <b>E</b> end activation ·
+      <b>Esc</b> cancel · <b>H</b> help</p>
+    </aside>
+  </main>
+  <div id="overlay" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
